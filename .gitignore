@@ -17,6 +17,7 @@ coverage/
 /.codex/
 
 # Server-specific configuration and previous site files
+/local/
 /sever-manager.toml
 /web-designer.toml
 /welcome.html
