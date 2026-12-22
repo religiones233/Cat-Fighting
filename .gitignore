@@ -1,0 +1,26 @@
+# Node and local build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.server-known-hosts
+/.codex/
+
+# Server-specific configuration and previous site files
+/sever-manager.toml
+/web-designer.toml
+/welcome.html
+/cat-riding-pig.png
+/cat-riding-pig.svg
+*.backup-*
+*.staged.html
