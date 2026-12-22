@@ -1,0 +1,26 @@
+{
+  "armored-kitten": {
+    "source": "armored-kitten.png",
+    "frame": { "width": 48, "height": 48 },
+    "origin": { "x": 0.57, "y": 0.96 },
+    "facing": "right",
+    "motion": {
+      "idleBobPixels": 1,
+      "idlePeriodMs": 900,
+      "walkBobPixels": 2,
+      "walkPeriodMs": 250
+    }
+  },
+  "rust-beetle": {
+    "source": "rust-beetle.png",
+    "frame": { "width": 32, "height": 32 },
+    "origin": { "x": 0.5, "y": 0.94 },
+    "facing": "left",
+    "motion": {
+      "idleBobPixels": 0,
+      "idlePeriodMs": 900,
+      "walkBobPixels": 1,
+      "walkPeriodMs": 180
+    }
+  }
+}

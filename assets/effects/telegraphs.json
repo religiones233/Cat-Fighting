@@ -1,0 +1,29 @@
+{
+  "charge": {
+    "shape": "rectangle",
+    "fill": "#e76f43",
+    "fillAlpha": 0.24,
+    "outline": "#ffbe73",
+    "outlineAlpha": 1,
+    "outlineWidth": 2,
+    "cue": "center-chevron"
+  },
+  "ground-slam": {
+    "shape": "circle",
+    "fill": "#de544c",
+    "fillAlpha": 0.23,
+    "outline": "#ffc191",
+    "outlineAlpha": 1,
+    "outlineWidth": 2,
+    "cue": "inner-progress-ring"
+  },
+  "cleave": {
+    "shape": "sector",
+    "fill": "#de544c",
+    "fillAlpha": 0.22,
+    "outline": "#ffcf89",
+    "outlineAlpha": 1,
+    "outlineWidth": 2,
+    "cue": "leading-arc"
+  }
+}
